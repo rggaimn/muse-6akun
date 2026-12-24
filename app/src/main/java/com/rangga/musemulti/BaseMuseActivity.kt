@@ -1,4 +1,4 @@
-﻿package com.rangga.musemulti
+package com.rangga.musemulti
 
 import android.annotation.SuppressLint
 import android.content.Intent

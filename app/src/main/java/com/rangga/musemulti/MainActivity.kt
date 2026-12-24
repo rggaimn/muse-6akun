@@ -1,2 +1,2 @@
-﻿package com.rangga.musemulti
+package com.rangga.musemulti
 class MainActivity : BaseMuseActivity(1)
