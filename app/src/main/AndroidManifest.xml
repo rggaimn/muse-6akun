@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.INTERNET" />
+    <application
+        android:allowBackup="true"
+        android:label="Muse 6-Akun"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.AppCompat.DayNight.NoActionBar"
+        android:usesCleartextTraffic="true">
+        <activity android:name=".MainActivity" android:exported="true" android:process=":akun1" android:configChanges="orientation|screenSize|keyboardHidden">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity android:name=".Account2Activity" android:process=":akun2" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".Account3Activity" android:process=":akun3" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".Account4Activity" android:process=":akun4" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".Account5Activity" android:process=":akun5" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".Account6Activity" android:process=":akun6" android:configChanges="orientation|screenSize|keyboardHidden" />
+    </application>
+</manifest>

@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#0f1117">
+    <HorizontalScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#161922"
+        android:scrollbars="none"
+        android:padding="8dp">
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+            <Button android:id="@+id/btnAcc1" android:layout_width="wrap_content" android:layout_height="38dp" android:text="Akun 1" android:textSize="12sp" android:textAllCaps="false" android:layout_marginEnd="6dp"/>
+            <Button android:id="@+id/btnAcc2" android:layout_width="wrap_content" android:layout_height="38dp" android:text="Akun 2" android:textSize="12sp" android:textAllCaps="false" android:layout_marginEnd="6dp"/>
+            <Button android:id="@+id/btnAcc3" android:layout_width="wrap_content" android:layout_height="38dp" android:text="Akun 3" android:textSize="12sp" android:textAllCaps="false" android:layout_marginEnd="6dp"/>
+            <Button android:id="@+id/btnAcc4" android:layout_width="wrap_content" android:layout_height="38dp" android:text="Akun 4" android:textSize="12sp" android:textAllCaps="false" android:layout_marginEnd="6dp"/>
+            <Button android:id="@+id/btnAcc5" android:layout_width="wrap_content" android:layout_height="38dp" android:text="Akun 5" android:textSize="12sp" android:textAllCaps="false" android:layout_marginEnd="6dp"/>
+            <Button android:id="@+id/btnAcc6" android:layout_width="wrap_content" android:layout_height="38dp" android:text="Akun 6" android:textSize="12sp" android:textAllCaps="false" android:layout_marginEnd="8dp"/>
+            <Button android:id="@+id/btnReload" android:layout_width="wrap_content" android:layout_height="38dp" android:text="↻" android:textSize="16sp" android:backgroundTint="#334155" android:textColor="#FFFFFF"/>
+        </LinearLayout>
+    </HorizontalScrollView>
+    <WebView android:id="@+id/webView" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" />
+</LinearLayout>
